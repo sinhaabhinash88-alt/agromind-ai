@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { PlusCircle, MessageSquare, Trash2, Leaf, X, ChevronRight } from 'lucide-react';
+import { PlusCircle, MessageSquare, Trash2, Leaf, X } from 'lucide-react';
 import { useChat } from '../context/ChatContext';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';

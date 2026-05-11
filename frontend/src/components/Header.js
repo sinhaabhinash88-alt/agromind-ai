@@ -6,7 +6,7 @@ import { useChat } from '../context/ChatContext';
 
 export default function Header({ onMenuClick, onClearChat }) {
   const { isDark, toggleTheme } = useTheme();
-  const { t, toggleLanguage, language } = useLanguage();
+  const { t, toggleLanguage } = useLanguage();
   const { activeChat } = useChat();
 
   const msgCount = activeChat?.messages?.length || 0;
