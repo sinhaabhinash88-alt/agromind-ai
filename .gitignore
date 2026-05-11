@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.log
+npm-debug.log*
+build/
+dist/
+.DS_Store
+Thumbs.db
+.cache/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
